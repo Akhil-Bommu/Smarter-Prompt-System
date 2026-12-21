@@ -1,2 +1,9 @@
 # Smarter-Prompt-System
 A Tool for Building, Organizing, Testing and Optimizing Prompts for Large Language Models
+Large Language Models (LLMs) produce answers whose quality depends heavily on the prompt, yet most users write prompts without structure and have no reliable way to tell whether one prompt is better than another. This often leads to inconsistent and average results, wasted effort, and prompts that are lost or rewritten from scratch.
+
+This project presents the Smarter Prompt System, a web-based tool that helps users design better prompts and measure their quality. The system has four main components. A Prompt Builder generates structured prompts from a chosen task, tone, level of detail and output format, and supports reusable templates with variable placeholders. A Prompt Library, backed by a SQLite database, lets users save, search, categorize and export their prompts. A Test and Compare module runs two prompt versions on a free LLM API and evaluates the responses using rule-based checks (length, format, keywords) together with an LLM-based judge, with scores averaged over multiple runs to reduce randomness. Finally, an Optimization feature suggests improved prompt rewrites, and score history is shown in charts so that improvements can be tracked over time.
+
+The application is implemented in Python with a Streamlit interface, uses free-tier LLM APIs, stores data locally in SQLite, and is verified with automated tests and deployed on a free hosting platform. The project demonstrates practical prompt engineering, API integration, database design, evaluation methods and software testing. The results show how structured prompting and measurable comparison can make AI-generated output more consistent and useful, while the report also discusses limitations such as judge bias and free API rate limits.
+
+Keywords: Prompt Engineering, Large Language Models, Prompt Evaluation, Streamlit, SQLite, LLM-as-Judge
